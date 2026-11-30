@@ -20,5 +20,5 @@ examples of these classes are:
 
     GameEngine class - compiles all the pieces of th game and builds the actual game state. 
 
-    ![Solitaire Diagram](Solitaire_diagram.pdf)
+![Solitaire Diagram](Solitaire_diagram.png)
 
