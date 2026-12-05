@@ -34,5 +34,4 @@ class Card:
         """flips card face up/down"""
         self.face_up = not self.face_up
 
-    def __repr__(self):
-        return f"Card({self.label}, {'up' if self.face_up else 'down'})"
+    

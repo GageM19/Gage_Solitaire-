@@ -23,7 +23,7 @@ class InputHandler:
         d = self.display
         if event.type == pygame.MOUSEBUTTONDOWN:
             hit = d.hit_test(event.pos)
-            print(event.button,event.pos,hit)
+            
             if not hit:
                 return
             pile, index = hit
